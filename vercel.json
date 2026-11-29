@@ -1,6 +1,14 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": null,
+  "installCommand": null,
   "outputDirectory": "public-site",
   "cleanUrls": true,
+  "rewrites": [
+    { "source": "/v2", "destination": "/v2/index.html" },
+    { "source": "/v2/", "destination": "/v2/index.html" }
+  ],
   "headers": [
     {
       "source": "/",
